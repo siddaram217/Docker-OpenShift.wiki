@@ -1,1 +1,1 @@
-Open Shift
+https://github.com/openshift/origin
