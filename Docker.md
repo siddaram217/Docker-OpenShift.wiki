@@ -60,8 +60,6 @@ Docker commands :
    - docker-compose up <docker-compose.yml, docker-compose.yaml> specify the yml file for running the docker compose.
    - docker-compose stop
    
-   
- 
 Docker Udemy example ans  :
 https://github.com/mmumshad/docker-training-answer-keys
 https://hub.docker.com/r/mmumshad/ansible-playable/
