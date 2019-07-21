@@ -21,6 +21,14 @@ Docker commands :
 	-it to accept the input from terminal
  => docker run -e <environment-variable-name>=<environment-variable-value> <image-id>
 	-e to specify the environment variables
+ => docker pull <image_id>/<image_name>
+         pull to only download image. will not run the image
+ => docker exec <container_id> <command>
+       exec to run command in running container
+ => docker rm <container_id>
+        rm to remove stopped container
+ => docker rmi <image_id>
+        rmi to remove image
 	
  => For access the docker running image we can use the docker ip/container ip with provided external port
    -If running in local machine we can use http://localhost:<external-port>
@@ -54,3 +62,5 @@ Docker commands :
    
    
  
+Docker Udemy example ans  :
+https://github.com/mmumshad/docker-training-answer-keys
