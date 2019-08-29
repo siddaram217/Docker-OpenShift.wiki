@@ -66,3 +66,4 @@ https://hub.docker.com/r/mmumshad/ansible-playable/
 https://github.com/mmumshad/ansible-playable/blob/master/Dockerfile
 https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example
 https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
+https://github.com/nishanttotla/DockerStaticSite
