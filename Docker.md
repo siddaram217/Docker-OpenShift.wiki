@@ -67,3 +67,5 @@ https://github.com/mmumshad/ansible-playable/blob/master/Dockerfile
 https://www.callicoder.com/spring-boot-mysql-react-docker-compose-example
 https://www.tecmint.com/install-apache-web-server-in-a-docker-container/
 https://github.com/nishanttotla/DockerStaticSite
+
+https://www.middlewareinventory.com/blog/docker-reverse-proxy-docker-apache-webserver-example/
